@@ -141,3 +141,16 @@ Exemple :
 |---|---|
 | Code | 404 |
 | Description | Pizza not found |
+
+### MCD
+
+Le modèle conceptuel de données ci-dessous respecte les normes Merise : entités au pluriel, identifiants naturels, association N,N entre pizzas et ingrédients.
+
+<img width="562" height="282" alt="MCD - Pizzas drawio" src="https://github.com/user-attachments/assets/84bc2ed7-7a41-41b7-a6cc-41c2fc95a601" />
+
+### MLD
+
+Le modèle logique de données découle directement du MCD. L'association N,N est transformée en table intermédiaire (`Pizzas_has_Ingredients`).
+
+<img width="731" height="173" alt="MLD - Pizzas IMG" src="https://github.com/user-attachments/assets/8fb593ea-b7c2-457c-9bcb-e74191ed26ae" />
+
