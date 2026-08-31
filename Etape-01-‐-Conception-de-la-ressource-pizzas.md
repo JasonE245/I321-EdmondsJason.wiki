@@ -149,13 +149,13 @@ Exemple :
 
 Le modèle conceptuel de données ci-dessous respecte les normes Merise : entités au pluriel, identifiants naturels, association N,N entre pizzas et ingrédients.
 
-<img width="863" height="224" alt="MCD - Pizzas drawio" src="https://github.com/user-attachments/assets/b9ebae3a-e4a4-44bf-ac60-742d086b0afc" />
+<img width="844" height="210" alt="MCD - Pizzas drawio" src="https://github.com/user-attachments/assets/c307c5dd-9f90-4eee-abb8-7e1e3bc37ab3" />
 
 ### MLD
 
 Le modèle logique de données découle directement du MCD. L'association N,N est transformée en table intermédiaire (`Pizzas_has_Ingredients`).
 
-<img width="731" height="173" alt="MLD - Pizzas IMG" src="https://github.com/user-attachments/assets/8fb593ea-b7c2-457c-9bcb-e74191ed26ae" />
+<img width="733" height="173" alt="MLD - Pizzas IMG" src="https://github.com/user-attachments/assets/55f831d6-b592-4069-b885-70aa9fcea1f5" />
 
 ## Diagramme de séquence
 
