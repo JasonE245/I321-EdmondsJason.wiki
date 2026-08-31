@@ -146,7 +146,7 @@ Exemple :
 
 Le modèle conceptuel de données ci-dessous respecte les normes Merise : entités au pluriel, identifiants naturels, association N,N entre pizzas et ingrédients.
 
-<img width="562" height="282" alt="MCD - Pizzas drawio" src="https://github.com/user-attachments/assets/84bc2ed7-7a41-41b7-a6cc-41c2fc95a601" />
+<img width="863" height="224" alt="MCD - Pizzas drawio" src="https://github.com/user-attachments/assets/b9ebae3a-e4a4-44bf-ac60-742d086b0afc" />
 
 ### MLD
 
