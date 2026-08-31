@@ -154,3 +154,9 @@ Le modèle logique de données découle directement du MCD. L'association N,N es
 
 <img width="731" height="173" alt="MLD - Pizzas IMG" src="https://github.com/user-attachments/assets/8fb593ea-b7c2-457c-9bcb-e74191ed26ae" />
 
+## Diagramme de séquence
+
+Le diagramme ci-dessous illustre le flux d'appel pour lister les pizzas (GET /pizzas), en mettant en évidence la responsabilité de chaque couche : routage, controller, puis accès aux données.
+
+<img width="813" height="586" alt="sequence-get-pizzas IMG" src="https://github.com/user-attachments/assets/7416d655-ac4d-41e3-a480-0ea629c0aa49" />
+
