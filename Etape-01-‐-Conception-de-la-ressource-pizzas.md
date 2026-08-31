@@ -155,7 +155,7 @@ Le modèle conceptuel de données ci-dessous respecte les normes Merise : entit�
 
 Le modèle logique de données découle directement du MCD. L'association N,N est transformée en table intermédiaire (`Pizzas_has_Ingredients`).
 
-<img width="733" height="173" alt="MLD - Pizzas IMG" src="https://github.com/user-attachments/assets/55f831d6-b592-4069-b885-70aa9fcea1f5" />
+<img width="733" height="173" alt="MLD - Pizzas IMG" src="https://github.com/user-attachments/assets/b18f1bc6-b349-40a9-bf55-b689103f1e25" />
 
 ## Diagramme de séquence
 
