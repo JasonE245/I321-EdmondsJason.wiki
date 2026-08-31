@@ -1,8 +1,8 @@
 # Etape 01 - Conception de la ressource pizzas
 
-# Routes de la ressource "pizzas"
+## Routes de la ressource "pizzas"
 
-## Lister les pizzas
+### Lister les pizzas
 
 | Critères | Valeur |
 |---|---|
@@ -31,7 +31,7 @@ Exemple :
 ]
 ```
 
-## Afficher une pizza
+### Afficher une pizza
 
 | Critères | Valeur |
 |---|---|
@@ -65,7 +65,7 @@ Exemple :
 | Code | 404 |
 | Description | Pizza not found |
 
-## Ajouter une pizza
+### Ajouter une pizza
 
 | Critères | Valeur |
 |---|---|
@@ -97,7 +97,7 @@ Exemple :
 | Code | 400 |
 | Description | Bad Request — missing or invalid fields |
 
-## Mettre à jour une pizza
+### Mettre à jour une pizza
 
 | Critères | Valeur |
 |---|---|
@@ -120,7 +120,7 @@ Exemple :
 | Code | 404 |
 | Description | Pizza not found |
 
-## Supprimer une pizza
+### Supprimer une pizza
 
 | Critères | Valeur |
 |---|---|
@@ -141,6 +141,9 @@ Exemple :
 |---|---|
 | Code | 404 |
 | Description | Pizza not found |
+
+
+## Modèle de données
 
 ### MCD
 
